@@ -109,9 +109,9 @@ def detect_posture(landmarks, frame=None):
 
 # -------------------- EMAIL FUNCTION -------------------- #
 def send_email(subject, message):
-    sender_email = "plamlightinfotarget@gmail.com"
-    sender_password = "doxz bjfl ilsb tffp"  # Gmail App Password
-    receiver_email = "ashwinsrinathdrive@gmail.com"
+    sender_email = "-------------@gmail.com"
+    sender_password = -------------------"  # Gmail App Password
+    receiver_email = "------------------@gmail.com"
 
     msg = MIMEText(message)
     msg['Subject'] = subject
